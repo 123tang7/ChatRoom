@@ -69,3 +69,5 @@ private:
 };
 
 #endif // CHATSERVER_H
+
+//2.添加异常处理
