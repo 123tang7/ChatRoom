@@ -71,3 +71,4 @@ private:
 #endif // CHATSERVER_H
 
 //2.添加异常处理
+//3.完善客户端与服务器的连接
